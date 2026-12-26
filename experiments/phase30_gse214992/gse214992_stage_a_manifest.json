@@ -1,0 +1,163 @@
+{
+  "phase": "phase30",
+  "study": "GSE214992",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "data_sha256": "41ac99011b07814f03b10b9a0e8620b06a1943de0906e312516a8ae4fcec06e5",
+  "bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "preds_npz_sha256": "1c3c2a382e6ab0deb9f3837e4f7a6244510a1615acb19f58118f9d40c5dd68af",
+  "n_genes_input": 38170,
+  "n_genes_model": 38170,
+  "n_cell_lines": 16,
+  "cell_lines": [
+    "LCLC",
+    "H1944",
+    "H441",
+    "H827",
+    "H4006",
+    "H358",
+    "H2030",
+    "H460",
+    "H1299",
+    "SW1573",
+    "EBC1",
+    "A549",
+    "H520",
+    "H2122",
+    "H1975",
+    "H3122"
+  ],
+  "used_baseline_columns": [
+    "5361_43_NSCLC_0hr_LCLC_GTGGCCT",
+    "5361_51_NSCLC_0hr_H1944_TTAGGCA",
+    "5361_50_NSCLC_0hr_H441_CGATGTA",
+    "5361_35_NSCLC_0hr_H827_GGCTACA",
+    "5361_46_NSCLC_0hr_H4006_GAGTGGA",
+    "5361_37_NSCLC_0hr_H358_AGTCAAC",
+    "5361_49_NSCLC_0hr_H2030_ATCACGA",
+    "5361_47_NSCLC_0hr_H460_ACTGATA",
+    "5361_38_NSCLC_0hr_H1299_AGTTCCG",
+    "5361_41_NSCLC_0hr_SW1573_GTCCGCA",
+    "5361_42_NSCLC_0hr_EBC1_GTGAAAC",
+    "5361_36_NSCLC_0hr_A549_CTTGTAA",
+    "5361_40_NSCLC_0hr_H520_CCGTCCC",
+    "5361_48_NSCLC_0hr_H2122_ATTCCTT",
+    "5361_45_NSCLC_0hr_H1975_CGTACGT",
+    "5361_39_NSCLC_0hr_H3122_ATGTCAG",
+    "5361_52_Tcell_0hr_TGACCAA"
+  ],
+  "horizon_hours": 16.0,
+  "tau_hours": 24.0,
+  "steps": 4,
+  "swap_cognate": 0.3,
+  "perm_seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "safety": {
+    "all_contractive": true,
+    "max_rho_off": 0.26361928971521326,
+    "max_real_eig_total": 0.09841728457579564
+  },
+  "stability_per_line": [
+    {
+      "line": "LCLC",
+      "contractive": true,
+      "max_rho_off": 0.06749593539946484,
+      "max_real_eig_total": 0.04403342714536679
+    },
+    {
+      "line": "H1944",
+      "contractive": true,
+      "max_rho_off": 0.07195779897329536,
+      "max_real_eig_total": 0.076891087401757
+    },
+    {
+      "line": "H441",
+      "contractive": true,
+      "max_rho_off": 0.04780466309743365,
+      "max_real_eig_total": 0.028577597358780044
+    },
+    {
+      "line": "H827",
+      "contractive": true,
+      "max_rho_off": 0.04273231703699245,
+      "max_real_eig_total": 0.06142898503472161
+    },
+    {
+      "line": "H4006",
+      "contractive": true,
+      "max_rho_off": 0.0874627101154026,
+      "max_real_eig_total": 0.022490685499007807
+    },
+    {
+      "line": "H358",
+      "contractive": true,
+      "max_rho_off": 0.11602833041447486,
+      "max_real_eig_total": 0.027493581479916394
+    },
+    {
+      "line": "H2030",
+      "contractive": true,
+      "max_rho_off": 0.1998221027423315,
+      "max_real_eig_total": 0.07826996708966652
+    },
+    {
+      "line": "H460",
+      "contractive": true,
+      "max_rho_off": 0.00532589713843322,
+      "max_real_eig_total": 0.07928786791528511
+    },
+    {
+      "line": "H1299",
+      "contractive": true,
+      "max_rho_off": 0.15557947383297605,
+      "max_real_eig_total": 0.019596286106376565
+    },
+    {
+      "line": "SW1573",
+      "contractive": true,
+      "max_rho_off": 0.23179895148947918,
+      "max_real_eig_total": 0.03996904040401758
+    },
+    {
+      "line": "EBC1",
+      "contractive": true,
+      "max_rho_off": 0.26361928971521326,
+      "max_real_eig_total": 0.044446206672809345
+    },
+    {
+      "line": "A549",
+      "contractive": true,
+      "max_rho_off": 0.015776009995662088,
+      "max_real_eig_total": 0.048069326589401024
+    },
+    {
+      "line": "H520",
+      "contractive": true,
+      "max_rho_off": 0.11833327827764449,
+      "max_real_eig_total": 0.04572991190206313
+    },
+    {
+      "line": "H2122",
+      "contractive": true,
+      "max_rho_off": 0.2156661346723449,
+      "max_real_eig_total": 0.05853695353085054
+    },
+    {
+      "line": "H1975",
+      "contractive": true,
+      "max_rho_off": 0.06657602892294193,
+      "max_real_eig_total": 0.023205865786875814
+    },
+    {
+      "line": "H3122",
+      "contractive": true,
+      "max_rho_off": 0.14710469083585487,
+      "max_real_eig_total": 0.09841728457579564
+    }
+  ]
+}

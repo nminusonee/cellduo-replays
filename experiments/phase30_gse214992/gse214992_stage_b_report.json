@@ -1,0 +1,129 @@
+{
+  "phase": "phase30",
+  "study": "GSE214992",
+  "stage": "STAGE_B_REVEAL",
+  "preds_npz_sha256": "1c3c2a382e6ab0deb9f3837e4f7a6244510a1615acb19f58118f9d40c5dd68af",
+  "n_cell_lines": 16,
+  "obs_de_thresh": 1.0,
+  "safety": {
+    "all_contractive": true,
+    "max_rho_off": 0.26361928971521326,
+    "max_real_eig_total": 0.09841728457579564
+  },
+  "results": {
+    "tumor_16h_minus_0h": {
+      "two_way": {
+        "n_pred_nz": 75.25,
+        "p_at_20": 0.8812,
+        "base_rate": 0.0603,
+        "enrichment_x": 16.7762,
+        "dir_acc": 0.9781,
+        "spearman_nz": 0.3371,
+        "pred_l2": 2.3505
+      },
+      "one_way": {
+        "n_pred_nz": 92.4375,
+        "p_at_20": 0.8844,
+        "base_rate": 0.0603,
+        "enrichment_x": 16.8487,
+        "dir_acc": 0.9781,
+        "spearman_nz": 0.3472,
+        "pred_l2": 3.0665
+      },
+      "partner_swap": {
+        "n_pred_nz": 1.375,
+        "p_at_20": 0.8125,
+        "base_rate": 0.0603,
+        "enrichment_x": 14.9125,
+        "dir_acc": 0.8125,
+        "spearman_nz": 0.0813,
+        "pred_l2": 0.0386
+      },
+      "perm_mean": {
+        "n_pred_nz": 19606.625,
+        "p_at_20": 0.9312,
+        "base_rate": 0.0603,
+        "enrichment_x": 17.7275,
+        "dir_acc": 0.9875,
+        "spearman_nz": -0.0073,
+        "pred_l2": 2.8842
+      }
+    },
+    "tcell_16h_minus_unmixed16h": {
+      "two_way": {
+        "n_pred_nz": 248.375,
+        "p_at_20": 0.6312,
+        "base_rate": 0.1306,
+        "enrichment_x": 5.3694,
+        "dir_acc": 0.4656,
+        "spearman_nz": -0.1845,
+        "pred_l2": 15.0399
+      },
+      "one_way": {
+        "n_pred_nz": 248.3125,
+        "p_at_20": 0.6312,
+        "base_rate": 0.1306,
+        "enrichment_x": 5.3694,
+        "dir_acc": 0.4656,
+        "spearman_nz": -0.1847,
+        "pred_l2": 14.928
+      },
+      "partner_swap": {
+        "n_pred_nz": 221.3125,
+        "p_at_20": 0.6312,
+        "base_rate": 0.1306,
+        "enrichment_x": 5.3694,
+        "dir_acc": 0.4656,
+        "spearman_nz": -0.1621,
+        "pred_l2": 0.4017
+      },
+      "perm_mean": {
+        "n_pred_nz": 18927.3125,
+        "p_at_20": 0.7312,
+        "base_rate": 0.1306,
+        "enrichment_x": 6.3325,
+        "dir_acc": 0.8625,
+        "spearman_nz": 0.2521,
+        "pred_l2": 1.2482
+      }
+    },
+    "tcell_16h_minus_0h": {
+      "two_way": {
+        "n_pred_nz": 248.375,
+        "p_at_20": 0.8281,
+        "base_rate": 0.1716,
+        "enrichment_x": 5.1394,
+        "dir_acc": 0.9437,
+        "spearman_nz": 0.5961,
+        "pred_l2": 15.0399
+      },
+      "one_way": {
+        "n_pred_nz": 248.3125,
+        "p_at_20": 0.8281,
+        "base_rate": 0.1716,
+        "enrichment_x": 5.1394,
+        "dir_acc": 0.9437,
+        "spearman_nz": 0.5953,
+        "pred_l2": 14.928
+      },
+      "partner_swap": {
+        "n_pred_nz": 221.3125,
+        "p_at_20": 0.8281,
+        "base_rate": 0.1716,
+        "enrichment_x": 5.1394,
+        "dir_acc": 0.9437,
+        "spearman_nz": 0.607,
+        "pred_l2": 0.4017
+      },
+      "perm_mean": {
+        "n_pred_nz": 18927.3125,
+        "p_at_20": 0.6844,
+        "base_rate": 0.1716,
+        "enrichment_x": 4.1375,
+        "dir_acc": 0.7594,
+        "spearman_nz": 0.2454,
+        "pred_l2": 1.2482
+      }
+    }
+  }
+}

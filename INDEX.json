@@ -28,6 +28,34 @@
         "stage_a_script": "experiments/phase29_gse215086/phase29_gse215086_stage_a.py",
         "stage_b_script": "experiments/phase29_gse215086/phase29_gse215086_stage_b.py"
       }
+    },
+    {
+      "id": "phase30_gse214992",
+      "study": "GSE214992",
+      "organism": "Homo sapiens",
+      "assay": "bulk RNA-seq",
+      "design": "Two-way 16 NSCLC cell lines <-> CD8+ T-cell 16h co-culture (both baselines + both endpoints)",
+      "status": "REVEALED",
+      "preds_npz_sha256": "1c3c2a382e6ab0deb9f3837e4f7a6244510a1615acb19f58118f9d40c5dd68af",
+      "key_metrics": {
+        "tumor_p_at_20": 0.8812,
+        "tumor_enrichment_x": 16.78,
+        "tumor_dir_acc": 0.9781,
+        "tumor_spearman_nz": 0.3371,
+        "tcell_vs_0h_p_at_20": 0.8281,
+        "tcell_vs_0h_dir_acc": 0.9437,
+        "tcell_vs_0h_spearman_nz": 0.5961,
+        "tcell_vs_unmixed16h_spearman_nz": -0.1845,
+        "all_contractive": true,
+        "max_rho_off": 0.2636
+      },
+      "artifacts": {
+        "manifest": "experiments/phase30_gse214992/gse214992_stage_a_manifest.json",
+        "predictions": "experiments/phase30_gse214992/gse214992_stage_a_preds.npz",
+        "report": "experiments/phase30_gse214992/gse214992_stage_b_report.json",
+        "stage_a_script": "experiments/phase30_gse214992/phase30_gse214992_stage_a.py",
+        "stage_b_script": "experiments/phase30_gse214992/phase30_gse214992_stage_b.py"
+      }
     }
   ]
 }
