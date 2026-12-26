@@ -1,0 +1,107 @@
+{
+  "study": "GSE215086",
+  "phase": "phase29",
+  "stage": "STAGE_B_REVEAL",
+  "preds_npz_sha256": "534488e09de4b41173e424162cecdf18df83ef74a65581ac5df3595f5839c3a2",
+  "gates": {
+    "G1_fresh_q1_p20": true,
+    "G2_fresh_q2_progeny": true,
+    "G3_controls": false,
+    "G4_safety": true
+  },
+  "gates_passed": "3/4",
+  "results": {
+    "fresh": {
+      "two_way": {
+        "n_pred_nz": 220,
+        "p_at_20": 0.85,
+        "base_rate": 0.0262,
+        "enrichment_x": 32.43,
+        "dir_acc": 0.95,
+        "progeny_spearman": 0.4286,
+        "tcr_eff_pred": 1.2464,
+        "tcr_eff_obs": 3.3211,
+        "tcr_eff_sign": 1.0
+      },
+      "one_way": {
+        "n_pred_nz": 220,
+        "p_at_20": 0.85,
+        "base_rate": 0.0262,
+        "enrichment_x": 32.43,
+        "dir_acc": 0.95,
+        "progeny_spearman": 0.4286,
+        "tcr_eff_pred": 1.2464,
+        "tcr_eff_obs": 3.3211,
+        "tcr_eff_sign": 1.0
+      },
+      "partner_swap": {
+        "n_pred_nz": 220,
+        "p_at_20": 0.85,
+        "base_rate": 0.0262,
+        "enrichment_x": 32.43,
+        "dir_acc": 0.95,
+        "progeny_spearman": 0.4374,
+        "tcr_eff_pred": 0.0337,
+        "tcr_eff_obs": 3.3211,
+        "tcr_eff_sign": 1.0
+      },
+      "perm_mean": {
+        "n_pred_nz": 0,
+        "p_at_20": 0.0,
+        "base_rate": 0.0262,
+        "enrichment_x": 0.0,
+        "dir_acc": 0.0,
+        "progeny_spearman": 0.0,
+        "tcr_eff_pred": 0.0,
+        "tcr_eff_obs": 3.3211,
+        "tcr_eff_sign": 0.0
+      }
+    },
+    "unstim": {
+      "two_way": {
+        "n_pred_nz": 220,
+        "p_at_20": 0.85,
+        "base_rate": 0.0368,
+        "enrichment_x": 23.13,
+        "dir_acc": 0.95,
+        "progeny_spearman": 0.3758,
+        "tcr_eff_pred": 1.245,
+        "tcr_eff_obs": 2.704,
+        "tcr_eff_sign": 1.0
+      },
+      "one_way": {
+        "n_pred_nz": 220,
+        "p_at_20": 0.85,
+        "base_rate": 0.0368,
+        "enrichment_x": 23.13,
+        "dir_acc": 0.95,
+        "progeny_spearman": 0.3758,
+        "tcr_eff_pred": 1.245,
+        "tcr_eff_obs": 2.704,
+        "tcr_eff_sign": 1.0
+      },
+      "partner_swap": {
+        "n_pred_nz": 220,
+        "p_at_20": 0.85,
+        "base_rate": 0.0368,
+        "enrichment_x": 23.13,
+        "dir_acc": 0.95,
+        "progeny_spearman": 0.3758,
+        "tcr_eff_pred": 0.0336,
+        "tcr_eff_obs": 2.704,
+        "tcr_eff_sign": 1.0
+      },
+      "perm_mean": {
+        "n_pred_nz": 0,
+        "p_at_20": 0.0,
+        "base_rate": 0.0368,
+        "enrichment_x": 0.0,
+        "dir_acc": 0.0,
+        "progeny_spearman": 0.0,
+        "tcr_eff_pred": 0.0,
+        "tcr_eff_obs": 2.704,
+        "tcr_eff_sign": 0.0
+      }
+    }
+  }
+}

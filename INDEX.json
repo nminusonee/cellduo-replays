@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "repository": "cellduo-replays",
+  "description": "Archived prospective Modal freeze-and-reveal experiment outcomes for CellduoReplay.",
+  "experiments": [
+    {
+      "id": "phase29_gse215086",
+      "study": "GSE215086",
+      "organism": "Homo sapiens",
+      "assay": "bulk RNA-seq",
+      "design": "Human CAR-T + tumor 24h co-culture (one-way immune target; no tumor baseline RNA-seq)",
+      "status": "REVEALED",
+      "gates_passed": "3/4",
+      "preds_npz_sha256": "534488e09de4b41173e424162cecdf18df83ef74a65581ac5df3595f5839c3a2",
+      "key_metrics": {
+        "fresh_p_at_20": 0.85,
+        "fresh_enrichment_x": 32.43,
+        "fresh_dir_acc": 0.95,
+        "fresh_progeny_spearman": 0.4286,
+        "tcr_eff_pred": 1.2464,
+        "tcr_eff_obs": 3.3211,
+        "two_way_vs_one_way_tied": true
+      },
+      "artifacts": {
+        "manifest": "experiments/phase29_gse215086/gse215086_stage_a_manifest.json",
+        "predictions": "experiments/phase29_gse215086/gse215086_stage_a_preds.npz",
+        "report": "experiments/phase29_gse215086/gse215086_stage_b_report.json",
+        "stage_a_script": "experiments/phase29_gse215086/phase29_gse215086_stage_a.py",
+        "stage_b_script": "experiments/phase29_gse215086/phase29_gse215086_stage_b.py"
+      }
+    }
+  ]
+}

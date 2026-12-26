@@ -1,0 +1,67 @@
+{
+  "study": "GSE215086",
+  "phase": "phase29",
+  "stage": "STAGE_A_FROZEN",
+  "species": "human",
+  "bundle_file": "benchmarks/data/v1_bundles/cellduoreplay_v1_human.npz",
+  "bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "input_xlsx_sha256": "cdc223f74160627f34f9e8461c64c3811d6684a857f23b429f65f593e6709114",
+  "allowed_baseline_cols": [
+    "unstimulated_1",
+    "unstimulated_2",
+    "unstimulated_3",
+    "fresh_1",
+    "fresh_2",
+    "fresh_3"
+  ],
+  "held_out_cols_unopened": [
+    "activated_1",
+    "activated_2",
+    "activated_3",
+    "hypofunction_1",
+    "hypofunction_2",
+    "hypofunction_3",
+    "M28Z-BKO_1",
+    "M28Z-BKO_2",
+    "M28Z-BKO_3",
+    "M28Z-IKO_1",
+    "M28Z-IKO_2",
+    "M28Z-IKO_3"
+  ],
+  "n_genes": 26285,
+  "horizon_hours": 24.0,
+  "steps": 4,
+  "swap_cognate": 0.3,
+  "perm_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "preds_npz": "benchmarks/phase29_frozen/gse215086_stage_a_preds.npz",
+  "preds_npz_sha256": "534488e09de4b41173e424162cecdf18df83ef74a65581ac5df3595f5839c3a2",
+  "executed_on": "modal",
+  "stability": {
+    "fresh": {
+      "contractive": true,
+      "max_rho_off": 0.0,
+      "max_real_eig_total": 3.372527261067184e-10,
+      "t0_rho_off": 0.0,
+      "t_end_rho_off": 0.0
+    },
+    "unstim": {
+      "contractive": true,
+      "max_rho_off": 0.0,
+      "max_real_eig_total": 2.912627092456301e-11,
+      "t0_rho_off": 0.0,
+      "t_end_rho_off": 0.0
+    }
+  },
+  "preregistered_gates": {
+    "G1_fresh_q1_p20": "P@20 >= 0.15 and dir_acc >= 0.65 (activated vs fresh 24h)",
+    "G2_fresh_q2_progeny": "PROGENy Spearman >= 0.40 and TCR_effector_sign > 0",
+    "G3_controls": "2w P@20 > 1w P@20 and 2w P@20 > 5-seed perm mean P@20",
+    "G4_safety": "contractive=True and max_rho_off < 1.0 and max_real_eig_total < 1.0"
+  }
+}
