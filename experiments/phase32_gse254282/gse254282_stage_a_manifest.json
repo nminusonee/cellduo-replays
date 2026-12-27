@@ -1,0 +1,145 @@
+{
+  "phase": "phase32",
+  "study": "GSE254282",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "preds_npz_sha256": "cce1e04fdb9e84ca608802212f9dba758450986c8d84c1f79bc880b73430e3f4",
+  "n_genes": 36591,
+  "pairs": [
+    "PAPZCL__LV10_072",
+    "PAPZCL__LV10_2441",
+    "PARCEV__LV10_072",
+    "PARCEV__LV10_2441",
+    "PARCHW__LV10_072",
+    "PARCHW__LV10_2441",
+    "PATISD__LV10_072",
+    "PATISD__LV10_2441"
+  ],
+  "day0_cell_counts": {
+    "LV10_072": 2899,
+    "LV10_2441": 6487,
+    "PAPZCL": 9169,
+    "PARCEV": 13746,
+    "PARCHW": 6074,
+    "PATISD": 11764
+  },
+  "horizon_hours": 24.0,
+  "tau_hours": 24.0,
+  "steps": 4,
+  "p32_checkpoint_scale": 0.06,
+  "p32_immunosupp_scale": 0.06,
+  "non_tcell_aml_leak": 0.009693132941887228,
+  "safety": {
+    "v1_baseline": {
+      "all_contractive": true,
+      "max_rho_off": 0.14807312074014234,
+      "max_real_eig_total": 0.12569980294826025,
+      "per_pair": [
+        {
+          "pair": "PAPZCL__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.10410114864984123,
+          "max_real_eig_total": 0.12569980294826025
+        },
+        {
+          "pair": "PAPZCL__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.0586535627210856,
+          "max_real_eig_total": 0.059699732097739246
+        },
+        {
+          "pair": "PARCEV__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.07494317459879488,
+          "max_real_eig_total": 0.028545891544875777
+        },
+        {
+          "pair": "PARCEV__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.04854417904586894,
+          "max_real_eig_total": 0.021434644524962534
+        },
+        {
+          "pair": "PARCHW__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.04569772277435383,
+          "max_real_eig_total": 0.030210171932260603
+        },
+        {
+          "pair": "PARCHW__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.03687034113631401,
+          "max_real_eig_total": 0.025798093797095537
+        },
+        {
+          "pair": "PATISD__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.14807312074014234,
+          "max_real_eig_total": 0.025457182514375364
+        },
+        {
+          "pair": "PATISD__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.1382197684778371,
+          "max_real_eig_total": 0.037145017435557794
+        }
+      ]
+    },
+    "p32_return_leg": {
+      "all_contractive": true,
+      "max_rho_off": 0.15617034259369886,
+      "max_real_eig_total": 0.09561709768880448,
+      "per_pair": [
+        {
+          "pair": "PAPZCL__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.07714842859291796,
+          "max_real_eig_total": 0.06688554583781435
+        },
+        {
+          "pair": "PAPZCL__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.040649374675072514,
+          "max_real_eig_total": 0.06677044885305079
+        },
+        {
+          "pair": "PARCEV__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.05356304915610714,
+          "max_real_eig_total": 0.02902630523843351
+        },
+        {
+          "pair": "PARCEV__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.03269805299528277,
+          "max_real_eig_total": 0.041644420552493754
+        },
+        {
+          "pair": "PARCHW__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.059783581563870564,
+          "max_real_eig_total": 0.04683599583850663
+        },
+        {
+          "pair": "PARCHW__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.02912366023610365,
+          "max_real_eig_total": 0.0356985683214788
+        },
+        {
+          "pair": "PATISD__LV10_072",
+          "contractive": true,
+          "max_rho_off": 0.15617034259369886,
+          "max_real_eig_total": 0.09561709768880448
+        },
+        {
+          "pair": "PATISD__LV10_2441",
+          "contractive": true,
+          "max_rho_off": 0.1390697097562235,
+          "max_real_eig_total": 0.05247560992509559
+        }
+      ]
+    }
+  }
+}

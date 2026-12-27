@@ -56,6 +56,34 @@
         "stage_a_script": "experiments/phase30_gse214992/phase30_gse214992_stage_a.py",
         "stage_b_script": "experiments/phase30_gse214992/phase30_gse214992_stage_b.py"
       }
+    },
+    {
+      "id": "phase32_gse254282",
+      "study": "GSE254282",
+      "organism": "Homo sapiens",
+      "assay": "10x scRNA-seq (pseudobulk)",
+      "design": "Two-way 4 primary pediatric AML samples <-> 2 cytotoxic T-cell donors (Day 0 -> 24h)",
+      "status": "REVEALED",
+      "preds_npz_sha256": "cce1e04fdb9e84ca608802212f9dba758450986c8d84c1f79bc880b73430e3f4",
+      "key_metrics": {
+        "p32_aml_p_at_20": 0.6875,
+        "v1_aml_p_at_20": 0.6062,
+        "p32_tcell_p_at_20": 0.675,
+        "v1_tcell_p_at_20": 0.6562,
+        "p32_cross_pair_rho_ifng": 0.7545,
+        "v1_cross_pair_rho_ifng": 0.6108,
+        "p32_cross_pair_rho_eff12": 0.1916,
+        "v1_cross_pair_rho_eff12": 0.0958,
+        "all_contractive": true,
+        "max_rho_off": 0.15617034259369886
+      },
+      "artifacts": {
+        "manifest": "experiments/phase32_gse254282/gse254282_stage_a_manifest.json",
+        "predictions": "experiments/phase32_gse254282/gse254282_stage_a_preds.npz",
+        "report": "experiments/phase32_gse254282/gse254282_stage_b_report.json",
+        "stage_a_script": "experiments/phase32_gse254282/phase32_gse254282_stage_a.py",
+        "stage_b_script": "experiments/phase32_gse254282/phase32_gse254282_stage_b.py"
+      }
     }
   ]
 }
