@@ -84,6 +84,37 @@
         "stage_a_script": "experiments/phase32_gse254282/phase32_gse254282_stage_a.py",
         "stage_b_script": "experiments/phase32_gse254282/phase32_gse254282_stage_b.py"
       }
+    },
+    {
+      "id": "phase34_gse324375",
+      "study": "GSE324375",
+      "organism": "Mus musculus",
+      "assay": "10x scRNA-seq + HTO (pseudobulk)",
+      "design": "Multi-timepoint two-sided B16.F10 melanoma <-> OT-I CD8+ T cells (0h -> 12h -> 48h, chained k=1..16 steps)",
+      "status": "REVEALED",
+      "preds_npz_sha256": "c31428a3d44f9565fc00a664d1ae78ff521ea4baaa8adb36893c2d871965a361",
+      "key_metrics": {
+        "v2_12h_b16_p20": 0.8,
+        "v2_12h_tc_p20": 0.5,
+        "v2_12h_tc_ratio": 0.9924,
+        "v2_48h_b16_p20": 0.85,
+        "v1_48h_b16_p20": 0.8,
+        "v2_48h_tc_p20": 0.45,
+        "v2_48h_tc_ratio": 1.00332,
+        "v1_48h_tc_ratio": 1.00687,
+        "v2_tc_2w_minus_1w_l2_12h": 0.0678,
+        "v2_tc_2w_minus_1w_l2_48h": 0.2637,
+        "all_contractive": true,
+        "max_rho_off": 0.11964573432883713,
+        "b16_non_tcell_leak": 0.0
+      },
+      "artifacts": {
+        "manifest": "experiments/phase34_gse324375/gse324375_stage_a_manifest.json",
+        "predictions": "experiments/phase34_gse324375/gse324375_stage_a_preds.npz",
+        "report": "experiments/phase34_gse324375/gse324375_stage_b_report.json",
+        "stage_a_script": "experiments/phase34_gse324375/phase34_gse324375_stage_a.py",
+        "stage_b_script": "experiments/phase34_gse324375/phase34_gse324375_stage_b.py"
+      }
     }
   ]
 }

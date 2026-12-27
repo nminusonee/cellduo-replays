@@ -1,0 +1,70 @@
+{
+  "phase": "phase34",
+  "study": "GSE324375",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "baseline_source": "GSM9574578 (1a GEX) + GSM9574594 (1a HTO: A0307/A0308/A0309 ONLY)",
+  "bundle_sha256": "5109768b6db7f3403371f230581e2679b2dc76ed70ca148fd994ea9ce3d60f35",
+  "preds_npz_sha256": "c31428a3d44f9565fc00a664d1ae78ff521ea4baaa8adb36893c2d871965a361",
+  "n_genes": 31017,
+  "n_baseline_barcodes": 5844,
+  "n_b16_0h": 916,
+  "n_tc_0h": 269,
+  "horizons_hours": [
+    12.0,
+    48.0,
+    168.0
+  ],
+  "step_counts": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "b16_non_tcell_leak": 0.0,
+  "safety": {
+    "v1_baseline": {
+      "all_contractive": true,
+      "max_rho_off": 0.12327538758807743,
+      "by_horizon": {
+        "12h": {
+          "contractive": true,
+          "max_rho_off": 0.12327538758807743,
+          "max_real_eig_total": 0.020410969533275265
+        },
+        "48h": {
+          "contractive": true,
+          "max_rho_off": 0.12327538758807743,
+          "max_real_eig_total": 0.020410969533275265
+        },
+        "168h": {
+          "contractive": true,
+          "max_rho_off": 0.12327538758807743,
+          "max_real_eig_total": 0.020410969533275265
+        }
+      }
+    },
+    "v2_full": {
+      "all_contractive": true,
+      "max_rho_off": 0.11964573432883713,
+      "by_horizon": {
+        "12h": {
+          "contractive": true,
+          "max_rho_off": 0.11964573432883713,
+          "max_real_eig_total": 0.015429867838982871
+        },
+        "48h": {
+          "contractive": true,
+          "max_rho_off": 0.11964573432883713,
+          "max_real_eig_total": 0.015429867838982871
+        },
+        "168h": {
+          "contractive": true,
+          "max_rho_off": 0.11964573432883713,
+          "max_real_eig_total": 0.015429867838982871
+        }
+      }
+    }
+  }
+}
