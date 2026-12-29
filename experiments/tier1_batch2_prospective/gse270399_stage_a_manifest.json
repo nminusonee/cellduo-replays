@@ -1,0 +1,139 @@
+{
+  "study": "GSE270399",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "modal_profile": "ananimm052",
+  "timestamp_utc": "2026-12-29T19:15:12.328890+00:00",
+  "git_commit": "2216510fc7da3d9038f4f3f89a88f1802e1c62ec",
+  "code_sha256": "43539ef5195034324b348970c78c4d7130943a7cf14ee3d2f1fe009141921875",
+  "v1_bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "v2_bundle_sha256": "bfcbbb8ecd4ce560fbe0b84f08803b0fabace8432bf479d9accb9259000bea23",
+  "preds_npz_sha256": "66bdaa35d4f09af8609aa7325e869e51d95c431d5b47d755bb9d8a320cece5b6",
+  "n_genes": 33514,
+  "qc": {
+    "car": {
+      "h5_qc": {
+        "n_features_total": 33538,
+        "n_gex_features": 33538,
+        "n_cells_raw": 8105,
+        "feature_types": [
+          "Gene Expression"
+        ],
+        "n_nans": 0,
+        "min_val": 1.0,
+        "max_val": 3711.0,
+        "is_integer_umi": true
+      },
+      "n_cd8": 1961,
+      "n_allt": 6995,
+      "n_b_tumor_cells": 4,
+      "lib_cd8": 32654783.0,
+      "lib_allt": 111915051.0,
+      "cd8_markers": {
+        "CD3D": 9.806,
+        "CD3E": 9.446,
+        "CD3G": 8.047,
+        "CD247": 9.017,
+        "CD8A": 8.33,
+        "CD8B": 7.719,
+        "CD4": 0.0,
+        "CD19": 0.0,
+        "CD22": 0.0,
+        "IFNG": 2.044,
+        "GZMB": 8.925,
+        "PRF1": 5.087,
+        "TNF": 3.296,
+        "LCP2": 6.731
+      }
+    },
+    "car_slp76": {
+      "h5_qc": {
+        "n_features_total": 33538,
+        "n_gex_features": 33538,
+        "n_cells_raw": 13090,
+        "feature_types": [
+          "Gene Expression"
+        ],
+        "n_nans": 0,
+        "min_val": 1.0,
+        "max_val": 2010.0,
+        "is_integer_umi": true
+      },
+      "n_cd8": 3255,
+      "n_allt": 12021,
+      "n_b_tumor_cells": 6,
+      "lib_cd8": 36980812.0,
+      "lib_allt": 124548891.0,
+      "cd8_markers": {
+        "CD3D": 9.887,
+        "CD3E": 9.59,
+        "CD3G": 7.952,
+        "CD247": 8.841,
+        "CD8A": 8.357,
+        "CD8B": 7.702,
+        "CD4": 0.0,
+        "CD19": 0.0,
+        "CD22": 0.0,
+        "IFNG": 1.991,
+        "GZMB": 9.199,
+        "PRF1": 5.142,
+        "TNF": 3.205,
+        "LCP2": 6.694
+      }
+    },
+    "freeze_car_cd8": {
+      "gate_tc_from_probe": 1.08776,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__5h": {
+          "contractive": true,
+          "max_rho_off": 0.000825
+        },
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000825
+        },
+        "v2_full__5h": {
+          "contractive": true,
+          "max_rho_off": 0.007849
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.007849
+        }
+      }
+    },
+    "freeze_car_allt": {
+      "gate_tc_from_probe": 1.08153,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "freeze_car_slp76_cd8": {
+      "gate_tc_from_probe": 1.14454,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__5h": {
+          "contractive": true,
+          "max_rho_off": 0.000658
+        },
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000704
+        },
+        "v2_full__5h": {
+          "contractive": true,
+          "max_rho_off": 0.007077
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.003589
+        }
+      }
+    },
+    "freeze_car_slp76_allt": {
+      "gate_tc_from_probe": 1.08138,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "study": "GSE218791",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "modal_profile": "ananimm052",
+  "timestamp_utc": "2026-12-29T19:15:12.328890+00:00",
+  "git_commit": "2216510fc7da3d9038f4f3f89a88f1802e1c62ec",
+  "code_sha256": "43539ef5195034324b348970c78c4d7130943a7cf14ee3d2f1fe009141921875",
+  "v1_bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "v2_bundle_sha256": "bfcbbb8ecd4ce560fbe0b84f08803b0fabace8432bf479d9accb9259000bea23",
+  "preds_npz_sha256": "1875ad5fe7488d729fd8c46a89524c9a92d0b63dd917ab1d0d0fa6415ab63930",
+  "n_genes": 43662,
+  "qc": {
+    "CD19_notumor_1": {
+      "is_cognate": true,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.99081,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 770286.25,
+        "lib_counts": 17701978.78
+      },
+      "markers": {
+        "CD3D": 7.797,
+        "CD3E": 10.737,
+        "CD3G": 6.44,
+        "CD247": 7.75,
+        "CD8A": 10.266,
+        "CD8B": 8.7,
+        "CD4": 6.295,
+        "CD19": 0.294,
+        "CD72": 3.133,
+        "IFNG": 5.575,
+        "GZMB": 9.456,
+        "PRF1": 8.223
+      },
+      "gate_tc_from_probe": 1.07667,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000443
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.00295
+        }
+      }
+    },
+    "CD19_notumor_2": {
+      "is_cognate": true,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.99092,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 763208.44,
+        "lib_counts": 17803097.34
+      },
+      "markers": {
+        "CD3D": 7.703,
+        "CD3E": 10.727,
+        "CD3G": 6.49,
+        "CD247": 7.737,
+        "CD8A": 10.302,
+        "CD8B": 8.692,
+        "CD4": 6.317,
+        "CD19": 0.0,
+        "CD72": 3.341,
+        "IFNG": 5.627,
+        "GZMB": 9.518,
+        "PRF1": 8.366
+      },
+      "gate_tc_from_probe": 1.0765,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "CD19_notumor_3": {
+      "is_cognate": true,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.99109,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 756631.56,
+        "lib_counts": 17697859.38
+      },
+      "markers": {
+        "CD3D": 7.708,
+        "CD3E": 10.769,
+        "CD3G": 6.507,
+        "CD247": 7.695,
+        "CD8A": 10.257,
+        "CD8B": 8.713,
+        "CD4": 6.371,
+        "CD19": 0.154,
+        "CD72": 3.28,
+        "IFNG": 5.578,
+        "GZMB": 9.436,
+        "PRF1": 8.284
+      },
+      "gate_tc_from_probe": 1.07636,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "CD72_notumor_1": {
+      "is_cognate": true,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.99133,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 799599.59,
+        "lib_counts": 17586931.43
+      },
+      "markers": {
+        "CD3D": 7.856,
+        "CD3E": 10.729,
+        "CD3G": 6.454,
+        "CD247": 7.859,
+        "CD8A": 10.423,
+        "CD8B": 8.607,
+        "CD4": 5.532,
+        "CD19": 0.0,
+        "CD72": 3.328,
+        "IFNG": 6.232,
+        "GZMB": 9.488,
+        "PRF1": 8.47
+      },
+      "gate_tc_from_probe": 1.07773,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000414
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.002926
+        }
+      }
+    },
+    "CD72_notumor_2": {
+      "is_cognate": true,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.99126,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 805136.8,
+        "lib_counts": 17605691.83
+      },
+      "markers": {
+        "CD3D": 7.948,
+        "CD3E": 10.707,
+        "CD3G": 6.389,
+        "CD247": 7.873,
+        "CD8A": 10.403,
+        "CD8B": 8.607,
+        "CD4": 5.459,
+        "CD19": 0.0,
+        "CD72": 3.561,
+        "IFNG": 6.339,
+        "GZMB": 9.513,
+        "PRF1": 8.52
+      },
+      "gate_tc_from_probe": 1.07781,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "CD72_notumor_3": {
+      "is_cognate": true,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.991,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 807501.5,
+        "lib_counts": 17642086.53
+      },
+      "markers": {
+        "CD3D": 7.895,
+        "CD3E": 10.773,
+        "CD3G": 6.411,
+        "CD247": 7.838,
+        "CD8A": 10.4,
+        "CD8B": 8.658,
+        "CD4": 5.651,
+        "CD19": 0.08,
+        "CD72": 3.383,
+        "IFNG": 6.182,
+        "GZMB": 9.495,
+        "PRF1": 8.461
+      },
+      "gate_tc_from_probe": 1.07796,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "Empty_notumor_1": {
+      "is_cognate": false,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.99139,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 855601.02,
+        "lib_counts": 17749033.61
+      },
+      "markers": {
+        "CD3D": 7.815,
+        "CD3E": 10.86,
+        "CD3G": 6.731,
+        "CD247": 7.963,
+        "CD8A": 10.174,
+        "CD8B": 8.885,
+        "CD4": 6.725,
+        "CD19": 0.079,
+        "CD72": 2.975,
+        "IFNG": 4.453,
+        "GZMB": 8.407,
+        "PRF1": 7.941
+      },
+      "gate_tc_from_probe": 1.07969,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.0
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000346
+        }
+      }
+    },
+    "Empty_notumor_2": {
+      "is_cognate": false,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.99142,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 765785.63,
+        "lib_counts": 17887447.19
+      },
+      "markers": {
+        "CD3D": 7.749,
+        "CD3E": 10.662,
+        "CD3G": 6.471,
+        "CD247": 8.037,
+        "CD8A": 10.249,
+        "CD8B": 8.828,
+        "CD4": 6.677,
+        "CD19": 0.0,
+        "CD72": 2.957,
+        "IFNG": 4.124,
+        "GZMB": 8.342,
+        "PRF1": 8.075
+      },
+      "gate_tc_from_probe": 1.07805,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "Empty_notumor_3": {
+      "is_cognate": false,
+      "file_qc": {
+        "val_col": "expected_count",
+        "n_rows": 58174,
+        "n_mapped_rows": 44697,
+        "mapped_count_frac": 0.9915,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 775324.05,
+        "lib_counts": 17848639.47
+      },
+      "markers": {
+        "CD3D": 7.811,
+        "CD3E": 10.681,
+        "CD3G": 6.355,
+        "CD247": 8.011,
+        "CD8A": 10.185,
+        "CD8B": 8.825,
+        "CD4": 6.581,
+        "CD19": 0.079,
+        "CD72": 2.714,
+        "IFNG": 4.514,
+        "GZMB": 8.338,
+        "PRF1": 8.004
+      },
+      "gate_tc_from_probe": 1.07814,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    }
+  }
+}

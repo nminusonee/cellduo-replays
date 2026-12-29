@@ -1,0 +1,369 @@
+{
+  "study": "GSE300381",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "modal_profile": "ananimm052",
+  "timestamp_utc": "2026-12-29T19:15:12.328890+00:00",
+  "git_commit": "2216510fc7da3d9038f4f3f89a88f1802e1c62ec",
+  "code_sha256": "43539ef5195034324b348970c78c4d7130943a7cf14ee3d2f1fe009141921875",
+  "v1_bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "v2_bundle_sha256": "bfcbbb8ecd4ce560fbe0b84f08803b0fabace8432bf479d9accb9259000bea23",
+  "preds_npz_sha256": "5b563cbbefdc6a8b3c970e697e308ab3691a91c8ac85e03320eb4a58937324e3",
+  "n_genes": 42938,
+  "qc": {
+    "CG1_D1": {
+      "gsm": "GSM9059361",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99574,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 236375.0,
+          "lib_counts": 14242110.21
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99569,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 237279.0,
+          "lib_counts": 14300174.0
+        }
+      ],
+      "lib_total": 28542284.2,
+      "markers": {
+        "CD3D": 7.749,
+        "CD3E": 8.882,
+        "CD3G": 7.349,
+        "CD247": 8.491,
+        "CD8A": 9.937,
+        "CD8B": 8.054,
+        "CD4": 6.85,
+        "LCK": 9.124,
+        "IFNG": 2.501,
+        "GZMB": 8.646,
+        "PRF1": 8.464
+      },
+      "gate_tc_from_probe": 1.07457,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000488
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.004245
+        }
+      }
+    },
+    "CG1_D2": {
+      "gsm": "GSM9059359",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99392,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 169644.0,
+          "lib_counts": 11073469.46
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99386,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 169526.0,
+          "lib_counts": 11087640.16
+        }
+      ],
+      "lib_total": 22161109.6,
+      "markers": {
+        "CD3D": 7.515,
+        "CD3E": 8.952,
+        "CD3G": 7.272,
+        "CD247": 8.726,
+        "CD8A": 9.7,
+        "CD8B": 7.865,
+        "CD4": 7.641,
+        "LCK": 9.137,
+        "IFNG": 2.906,
+        "GZMB": 8.637,
+        "PRF1": 8.107
+      },
+      "gate_tc_from_probe": 1.0735,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "CG1_D3": {
+      "gsm": "GSM9059375",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.97479,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 742702.0,
+          "lib_counts": 34276542.28
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.97479,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 741590.0,
+          "lib_counts": 34203225.95
+        }
+      ],
+      "lib_total": 68479768.2,
+      "markers": {
+        "CD3D": 8.585,
+        "CD3E": 9.409,
+        "CD3G": 7.666,
+        "CD247": 8.313,
+        "CD8A": 10.367,
+        "CD8B": 8.923,
+        "CD4": 6.611,
+        "LCK": 9.387,
+        "IFNG": 5.021,
+        "GZMB": 8.899,
+        "PRF1": 8.983
+      },
+      "gate_tc_from_probe": 1.08066,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "CG1_D4": {
+      "gsm": "GSM9059376",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99077,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 699609.0,
+          "lib_counts": 34499117.73
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99077,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 698157.0,
+          "lib_counts": 34315931.32
+        }
+      ],
+      "lib_total": 68815049.1,
+      "markers": {
+        "CD3D": 8.653,
+        "CD3E": 9.305,
+        "CD3G": 7.599,
+        "CD247": 9.124,
+        "CD8A": 10.395,
+        "CD8B": 9.072,
+        "CD4": 7.793,
+        "LCK": 9.643,
+        "IFNG": 4.45,
+        "GZMB": 8.699,
+        "PRF1": 9.418
+      },
+      "gate_tc_from_probe": 1.08054,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "LCK_D1": {
+      "gsm": "GSM9059362",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99427,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 186394.0,
+          "lib_counts": 11349009.67
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99433,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 186780.0,
+          "lib_counts": 11374502.51
+        }
+      ],
+      "lib_total": 22723512.2,
+      "markers": {
+        "CD3D": 7.764,
+        "CD3E": 8.946,
+        "CD3G": 7.26,
+        "CD247": 7.945,
+        "CD8A": 10.055,
+        "CD8B": 8.101,
+        "CD4": 6.761,
+        "LCK": 9.824,
+        "IFNG": 2.661,
+        "GZMB": 8.929,
+        "PRF1": 8.446
+      },
+      "gate_tc_from_probe": 1.07301,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000637
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.003929
+        }
+      }
+    },
+    "LCK_D2": {
+      "gsm": "GSM9059360",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99608,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 197999.0,
+          "lib_counts": 11297739.09
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99602,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 198035.0,
+          "lib_counts": 11310644.59
+        }
+      ],
+      "lib_total": 22608383.7,
+      "markers": {
+        "CD3D": 7.635,
+        "CD3E": 9.023,
+        "CD3G": 7.35,
+        "CD247": 8.193,
+        "CD8A": 9.622,
+        "CD8B": 7.923,
+        "CD4": 7.654,
+        "LCK": 10.097,
+        "IFNG": 2.637,
+        "GZMB": 8.787,
+        "PRF1": 8.074
+      },
+      "gate_tc_from_probe": 1.07431,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "LCK_D3": {
+      "gsm": "GSM9059381",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99095,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 871162.0,
+          "lib_counts": 42237332.33
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99096,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 870377.0,
+          "lib_counts": 42134597.67
+        }
+      ],
+      "lib_total": 84371930.0,
+      "markers": {
+        "CD3D": 8.533,
+        "CD3E": 9.207,
+        "CD3G": 7.311,
+        "CD247": 8.258,
+        "CD8A": 10.275,
+        "CD8B": 8.955,
+        "CD4": 6.747,
+        "LCK": 10.141,
+        "IFNG": 3.606,
+        "GZMB": 8.652,
+        "PRF1": 9.124
+      },
+      "gate_tc_from_probe": 1.0784,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "LCK_D4": {
+      "gsm": "GSM9059382",
+      "lanes": [
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.9941,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 857845.0,
+          "lib_counts": 39785668.16
+        },
+        {
+          "val_col": "NumReads",
+          "n_rows": 60483,
+          "n_mapped_rows": 43954,
+          "mapped_count_frac": 0.99401,
+          "n_nans": 0,
+          "min_val": 0.0,
+          "max_val": 852121.0,
+          "lib_counts": 39495040.03
+        }
+      ],
+      "lib_total": 79280708.2,
+      "markers": {
+        "CD3D": 8.682,
+        "CD3E": 9.264,
+        "CD3G": 7.595,
+        "CD247": 8.53,
+        "CD8A": 10.283,
+        "CD8B": 9.165,
+        "CD4": 7.6,
+        "LCK": 10.288,
+        "IFNG": 3.841,
+        "GZMB": 8.511,
+        "PRF1": 9.229
+      },
+      "gate_tc_from_probe": 1.0796,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    }
+  }
+}

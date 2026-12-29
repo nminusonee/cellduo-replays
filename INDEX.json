@@ -115,6 +115,202 @@
         "stage_a_script": "experiments/phase34_gse324375/phase34_gse324375_stage_a.py",
         "stage_b_script": "experiments/phase34_gse324375/phase34_gse324375_stage_b.py"
       }
+    },
+    {
+      "id": "tier1_gse277569",
+      "study": "GSE277569",
+      "organism": "Homo sapiens",
+      "assay": "10x 5' scRNA-seq (pseudobulk)",
+      "design": "Two-way human melanoma PDOTS <-> B7-H3.CAR-T +/- anti-PD-1 (0h -> 24h) + CellGemma 6-mode ablation",
+      "status": "REVEALED",
+      "preds_npz_sha256": "00dabacb68b279472f9e3566590013b6cc457043b19bb519fb812e33eba4c513",
+      "key_metrics": {
+        "v2_tc_2w_p20": 0.95,
+        "v1_tc_2w_p20": 0.9,
+        "v2_mel_mono_p20": 0.45,
+        "v1_mel_mono_p20": 0.35,
+        "apd1_chk000_eff_mae": 0.1257,
+        "apd1_chk006_eff_mae": 0.1214,
+        "apd1_chk006_dir_acc": 0.75,
+        "apd1_chk006_spearman_nz": 0.2538,
+        "mel_non_tcell_leak": 0.0,
+        "all_contractive": true,
+        "max_rho_off": 0.016829
+      },
+      "artifacts": {
+        "manifest": "experiments/tier1_pending_prospective/gse277569_stage_a_manifest.json",
+        "predictions": "experiments/tier1_pending_prospective/gse277569_stage_a_preds.npz",
+        "report": "experiments/tier1_pending_prospective/gse277569_stage_b_report.json",
+        "summary_md": "experiments/tier1_pending_prospective/tier1_pending_prospective_report.md",
+        "stage_a_script": "experiments/tier1_pending_prospective/run_pending_tier1_stage_a.py",
+        "stage_b_script": "experiments/tier1_pending_prospective/run_pending_tier1_stage_b.py"
+      }
+    },
+    {
+      "id": "tier1_gse303680",
+      "study": "GSE303680",
+      "organism": "Homo sapiens",
+      "assay": "10x 3' scRNA-seq + HTO (pseudobulk)",
+      "design": "Human NSCLC PDTF +/- anti-PD-1 (48h, paired BS788 & BS786 CD8+ TILs) + CellGemma 6-mode ablation",
+      "status": "REVEALED",
+      "preds_npz_sha256": "c5bbd42b30f24876aa0f14d4737134bfc3a5f99fbee76c99a175036f6f64c454",
+      "key_metrics": {
+        "bs788_chk000_eff_mae": 0.7608,
+        "bs788_chk006_eff_mae": 0.74,
+        "bs788_chk010_eff_mae": 0.7317,
+        "bs786_chk000_eff_mae": 0.1276,
+        "bs786_chk006_eff_mae": 0.1646,
+        "mean_full_ratio_chk006": 1.00097,
+        "all_contractive": true
+      },
+      "artifacts": {
+        "manifest": "experiments/tier1_pending_prospective/gse303680_stage_a_manifest.json",
+        "predictions": "experiments/tier1_pending_prospective/gse303680_stage_a_preds.npz",
+        "report": "experiments/tier1_pending_prospective/gse303680_stage_b_report.json",
+        "summary_md": "experiments/tier1_pending_prospective/tier1_pending_prospective_report.md",
+        "stage_a_script": "experiments/tier1_pending_prospective/run_pending_tier1_stage_a.py",
+        "stage_b_script": "experiments/tier1_pending_prospective/run_pending_tier1_stage_b.py"
+      }
+    },
+    {
+      "id": "tier1_b2_gse270399",
+      "study": "GSE270399",
+      "organism": "Homo sapiens",
+      "assay": "10x 5' scRNA-seq (pseudobulk)",
+      "design": "Human CD22.CAR-T +/- MT-SLP-76 multi-timepoint stimulation (0h -> 5h -> 24h)",
+      "status": "REVEALED",
+      "stage_a_git_commit": "ca5ab47",
+      "preds_npz_sha256": "66bdaa35d4f09af8609aa7325e869e51d95c431d5b47d755bb9d8a320cece5b6",
+      "key_metrics": {
+        "v2_cd8_5h_p20": 0.8,
+        "v1_cd8_5h_p20": 0.775,
+        "v2_cd8_5h_dir_acc": 0.9,
+        "v2_cd8_24h_p20": 0.575,
+        "v2_cd8_24h_eff12_mae": 1.294,
+        "cd8_24h_eff12_cb_mae": 2.17,
+        "all_contractive": true,
+        "max_rho_off": 0.007849
+      },
+      "artifacts": {
+        "manifest": "experiments/tier1_batch2_prospective/gse270399_stage_a_manifest.json",
+        "predictions": "experiments/tier1_batch2_prospective/gse270399_stage_a_preds.npz",
+        "report": "experiments/tier1_batch2_prospective/gse270399_stage_b_report.json",
+        "summary_md": "experiments/tier1_batch2_prospective/tier1_batch2_prospective_report.md",
+        "stage_a_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_a.py",
+        "stage_b_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_b.py"
+      }
+    },
+    {
+      "id": "tier1_b2_gse272300",
+      "study": "GSE272300",
+      "organism": "Homo sapiens",
+      "assay": "bulk RNA-seq",
+      "design": "Human FACS-sorted CD8+ & CD4+ CS1-CAR-T +/- MM1S multiple myeloma (24h)",
+      "status": "REVEALED",
+      "stage_a_git_commit": "ca5ab47",
+      "preds_npz_sha256": "d600a1a40fa3ac60a02eab0ad7d40f5ab41e016ddac0d333af1ec99c53c3619b",
+      "key_metrics": {
+        "v2_cd8_p20": 0.6,
+        "v2_cd8_eff12_mae": 1.901,
+        "cd8_eff12_cb_mae": 2.867,
+        "v2_cd4_p20": 0.725,
+        "v2_cd4_dir_acc": 0.875,
+        "v2_cd4_eff12_mae": 2.291,
+        "all_contractive": true,
+        "max_rho_off": 0.007464
+      },
+      "artifacts": {
+        "manifest": "experiments/tier1_batch2_prospective/gse272300_stage_a_manifest.json",
+        "predictions": "experiments/tier1_batch2_prospective/gse272300_stage_a_preds.npz",
+        "report": "experiments/tier1_batch2_prospective/gse272300_stage_b_report.json",
+        "summary_md": "experiments/tier1_batch2_prospective/tier1_batch2_prospective_report.md",
+        "stage_a_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_a.py",
+        "stage_b_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_b.py"
+      }
+    },
+    {
+      "id": "tier1_b2_gse218791",
+      "study": "GSE218791",
+      "organism": "Homo sapiens",
+      "assay": "bulk RNA-seq (RSEM)",
+      "design": "Human CD19 / CD72 / Empty CAR-T +/- SEM B-ALL (24h, cognate vs non-cognate Q3b)",
+      "status": "REVEALED",
+      "stage_a_git_commit": "ca5ab47",
+      "preds_npz_sha256": "1875ad5fe7488d729fd8c46a89524c9a92d0b63dd917ab1d0d0fa6415ab63930",
+      "key_metrics": {
+        "v2_cd19_p20": 0.6,
+        "v2_cd19_eff12_mae": 1.443,
+        "v2_q3b_cd19_minus_empty_p20": 0.65,
+        "v2_q3b_cd19_minus_empty_eff12_mae": 1.244,
+        "v1_q3b_cd19_minus_empty_eff12_mae": 1.356,
+        "v2_q3b_cd72_minus_empty_p20": 0.45,
+        "all_contractive": true,
+        "max_rho_off": 0.00295
+      },
+      "artifacts": {
+        "manifest": "experiments/tier1_batch2_prospective/gse218791_stage_a_manifest.json",
+        "predictions": "experiments/tier1_batch2_prospective/gse218791_stage_a_preds.npz",
+        "report": "experiments/tier1_batch2_prospective/gse218791_stage_b_report.json",
+        "summary_md": "experiments/tier1_batch2_prospective/tier1_batch2_prospective_report.md",
+        "stage_a_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_a.py",
+        "stage_b_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_b.py"
+      }
+    },
+    {
+      "id": "tier1_b2_gse300381",
+      "study": "GSE300381",
+      "organism": "Homo sapiens",
+      "assay": "bulk RNA-seq (Salmon)",
+      "design": "Human CG1.CAR & CG1.ZZ.CAR.LCK T cells + AML (Day 0 -> Day 1 [24h] & Day 5 [120h], n=8 pairs)",
+      "status": "REVEALED",
+      "stage_a_git_commit": "ca5ab47",
+      "preds_npz_sha256": "5b563cbbefdc6a8b3c970e697e308ab3691a91c8ac85e03320eb4a58937324e3",
+      "key_metrics": {
+        "v2_24h_p20": 0.556,
+        "v2_24h_eff12_mae": 1.164,
+        "v2_120h_full_ratio": 1.01922,
+        "v1_120h_full_ratio": 1.03005,
+        "v2_120h_eff12_mae": 1.542,
+        "v1_120h_eff12_mae": 2.008,
+        "all_contractive": true,
+        "max_rho_off": 0.004245
+      },
+      "artifacts": {
+        "manifest": "experiments/tier1_batch2_prospective/gse300381_stage_a_manifest.json",
+        "predictions": "experiments/tier1_batch2_prospective/gse300381_stage_a_preds.npz",
+        "report": "experiments/tier1_batch2_prospective/gse300381_stage_b_report.json",
+        "summary_md": "experiments/tier1_batch2_prospective/tier1_batch2_prospective_report.md",
+        "stage_a_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_a.py",
+        "stage_b_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_b.py"
+      }
+    },
+    {
+      "id": "tier1_b2_gse220729",
+      "study": "GSE220729",
+      "organism": "Homo sapiens",
+      "assay": "bulk RNA-seq (Salmon)",
+      "design": "Human OVCAR5 + CD8+ supernatant / IFN-g + TNF-a (2h/6h/12h/24h soluble kinetics + zero-leak)",
+      "status": "REVEALED_WITH_DEV_DIAG",
+      "stage_a_git_commit": "ca5ab47",
+      "preds_npz_sha256": "86386b857ae3224027afcd267a0c77bef0cf41c66d8e81f9dcdfba024df1a4d4",
+      "key_metrics": {
+        "ovcar5_non_tcell_leak": 0.0,
+        "prospective_cog0_sn_24h_p20": 0.05,
+        "dev_diag_cog1_sn_24h_p20": 0.95,
+        "dev_diag_cog1_ifng_tnf_24h_p20": 1.0,
+        "dev_diag_cog1_ifng_specificity": 0.9,
+        "dev_diag_cog1_tnf_specificity": 0.9,
+        "all_contractive": true,
+        "max_rho_off": 0.0
+      },
+      "artifacts": {
+        "manifest": "experiments/tier1_batch2_prospective/gse220729_stage_a_manifest.json",
+        "predictions": "experiments/tier1_batch2_prospective/gse220729_stage_a_preds.npz",
+        "report": "experiments/tier1_batch2_prospective/gse220729_stage_b_report.json",
+        "summary_md": "experiments/tier1_batch2_prospective/tier1_batch2_prospective_report.md",
+        "stage_a_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_a.py",
+        "stage_b_script": "experiments/tier1_batch2_prospective/run_pending_tier1_batch2_stage_b.py"
+      }
     }
   ]
 }

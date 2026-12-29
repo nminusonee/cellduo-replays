@@ -1,0 +1,131 @@
+{
+  "study": "GSE272300",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "modal_profile": "ananimm052",
+  "timestamp_utc": "2026-12-29T19:15:12.328890+00:00",
+  "git_commit": "2216510fc7da3d9038f4f3f89a88f1802e1c62ec",
+  "code_sha256": "43539ef5195034324b348970c78c4d7130943a7cf14ee3d2f1fe009141921875",
+  "v1_bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "v2_bundle_sha256": "bfcbbb8ecd4ce560fbe0b84f08803b0fabace8432bf479d9accb9259000bea23",
+  "preds_npz_sha256": "d600a1a40fa3ac60a02eab0ad7d40f5ab41e016ddac0d333af1ec99c53c3619b",
+  "n_genes": 25168,
+  "qc": {
+    "matrix_qc": {
+      "baseline_columns_used": [
+        "Veh_1_CD4",
+        "Veh_1_CD8",
+        "Veh_2_CD4",
+        "Veh_2_CD8"
+      ],
+      "n_rows": 25168,
+      "n_mapped_rows": 25168,
+      "n_genes": 25168,
+      "n_nans": 0,
+      "min_val": 0.0,
+      "max_val": 516761.0
+    },
+    "Veh_1_CD4": {
+      "orig_col": "Veh_1_CD4",
+      "lib_counts": 17052641.0,
+      "markers": {
+        "CD3D": 7.463,
+        "CD3E": 9.197,
+        "CD3G": 7.951,
+        "CD247": 7.95,
+        "CD8A": 0.0,
+        "CD8B": 0.082,
+        "CD4": 8.73,
+        "SLAMF7": 4.455,
+        "SDC1": 0.0,
+        "IFNG": 0.91,
+        "GZMB": 1.553,
+        "PRF1": 5.622
+      },
+      "gate_tc_from_probe": 1.04488,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000597
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.00261
+        }
+      }
+    },
+    "Veh_1_CD8": {
+      "orig_col": "Veh_1_CD8",
+      "lib_counts": 14368900.0,
+      "markers": {
+        "CD3D": 7.744,
+        "CD3E": 9.282,
+        "CD3G": 7.89,
+        "CD247": 7.881,
+        "CD8A": 9.572,
+        "CD8B": 7.867,
+        "CD4": 0.0,
+        "SLAMF7": 7.731,
+        "SDC1": 0.0,
+        "IFNG": 2.352,
+        "GZMB": 5.674,
+        "PRF1": 7.311
+      },
+      "gate_tc_from_probe": 1.10665,
+      "gate_probe_from_tc": 0.0,
+      "stability": {
+        "v1_baseline__24h": {
+          "contractive": true,
+          "max_rho_off": 0.000736
+        },
+        "v2_full__24h": {
+          "contractive": true,
+          "max_rho_off": 0.007464
+        }
+      }
+    },
+    "Veh_2_CD4": {
+      "orig_col": "Veh_2_CD4",
+      "lib_counts": 15742029.0,
+      "markers": {
+        "CD3D": 7.55,
+        "CD3E": 9.186,
+        "CD3G": 8.087,
+        "CD247": 8.085,
+        "CD8A": 0.089,
+        "CD8B": 0.398,
+        "CD4": 8.999,
+        "SLAMF7": 4.546,
+        "SDC1": 0.0,
+        "IFNG": 1.948,
+        "GZMB": 2.394,
+        "PRF1": 6.439
+      },
+      "gate_tc_from_probe": 1.04542,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    },
+    "Veh_2_CD8": {
+      "orig_col": "Veh_2_CD8",
+      "lib_counts": 17026077.0,
+      "markers": {
+        "CD3D": 8.047,
+        "CD3E": 9.504,
+        "CD3G": 8.312,
+        "CD247": 7.921,
+        "CD8A": 9.872,
+        "CD8B": 8.167,
+        "CD4": 1.269,
+        "SLAMF7": 7.445,
+        "SDC1": 0.0,
+        "IFNG": 3.081,
+        "GZMB": 6.356,
+        "PRF1": 8.427
+      },
+      "gate_tc_from_probe": 1.111,
+      "gate_probe_from_tc": 0.0,
+      "stability": {}
+    }
+  }
+}

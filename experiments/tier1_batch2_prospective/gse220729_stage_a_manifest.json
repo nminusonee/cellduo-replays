@@ -1,0 +1,125 @@
+{
+  "study": "GSE220729",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "modal_profile": "ananimm052",
+  "timestamp_utc": "2026-12-29T19:15:12.328890+00:00",
+  "git_commit": "2216510fc7da3d9038f4f3f89a88f1802e1c62ec",
+  "code_sha256": "43539ef5195034324b348970c78c4d7130943a7cf14ee3d2f1fe009141921875",
+  "v1_bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "v2_bundle_sha256": "bfcbbb8ecd4ce560fbe0b84f08803b0fabace8432bf479d9accb9259000bea23",
+  "preds_npz_sha256": "86386b857ae3224027afcd267a0c77bef0cf41c66d8e81f9dcdfba024df1a4d4",
+  "n_genes": 26224,
+  "qc": {
+    "2h": {
+      "gsm": "GSM6813155",
+      "file_qc": {
+        "val_col": "NumReads",
+        "n_rows": 33538,
+        "n_mapped_rows": 26255,
+        "mapped_count_frac": 0.99527,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 239880.0,
+        "lib_counts": 13077881.71
+      },
+      "markers": {
+        "EPCAM": 6.25,
+        "KRT8": 10.431,
+        "KRT18": 10.21,
+        "IFNGR1": 5.56,
+        "IFNGR2": 5.714,
+        "TNFRSF1A": 6.997,
+        "B2M": 9.785,
+        "CD3D": 0.0,
+        "CD8A": 0.618
+      },
+      "stability": {}
+    },
+    "6h": {
+      "gsm": "GSM6813158",
+      "file_qc": {
+        "val_col": "NumReads",
+        "n_rows": 33538,
+        "n_mapped_rows": 26255,
+        "mapped_count_frac": 0.99508,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 219482.0,
+        "lib_counts": 13128588.18
+      },
+      "markers": {
+        "EPCAM": 6.228,
+        "KRT8": 10.618,
+        "KRT18": 10.188,
+        "IFNGR1": 5.441,
+        "IFNGR2": 5.802,
+        "TNFRSF1A": 7.17,
+        "B2M": 9.579,
+        "CD3D": 0.106,
+        "CD8A": 0.753
+      },
+      "stability": {}
+    },
+    "12h": {
+      "gsm": "GSM6813170",
+      "file_qc": {
+        "val_col": "NumReads",
+        "n_rows": 33538,
+        "n_mapped_rows": 26255,
+        "mapped_count_frac": 0.9949,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 205656.0,
+        "lib_counts": 10808914.51
+      },
+      "markers": {
+        "EPCAM": 6.231,
+        "KRT8": 10.577,
+        "KRT18": 10.263,
+        "IFNGR1": 5.445,
+        "IFNGR2": 5.877,
+        "TNFRSF1A": 7.283,
+        "B2M": 9.724,
+        "CD3D": 0.0,
+        "CD8A": 0.353
+      },
+      "stability": {}
+    },
+    "24h": {
+      "gsm": "GSM6813182",
+      "file_qc": {
+        "val_col": "NumReads",
+        "n_rows": 33538,
+        "n_mapped_rows": 26255,
+        "mapped_count_frac": 0.99504,
+        "n_nans": 0,
+        "min_val": 0.0,
+        "max_val": 232913.0,
+        "lib_counts": 10560996.06
+      },
+      "markers": {
+        "EPCAM": 6.304,
+        "KRT8": 10.652,
+        "KRT18": 10.388,
+        "IFNGR1": 5.592,
+        "IFNGR2": 6.222,
+        "TNFRSF1A": 7.365,
+        "B2M": 9.87,
+        "CD3D": 0.0,
+        "CD8A": 0.25
+      },
+      "stability": {
+        "v1_baseline": {
+          "contractive": true,
+          "max_rho_off": 0.0
+        },
+        "v2_full": {
+          "contractive": true,
+          "max_rho_off": 0.0
+        }
+      }
+    },
+    "ovcar5_non_tcell_leak": 0.0
+  }
+}
