@@ -616,7 +616,7 @@ def eval_gse220729(npz: Any, outcomes: dict) -> dict:
 
 
 def main() -> None:
-    assert_modal_profile("ananimm052")
+    assert_modal_profile()
     studies = ["GSE270399", "GSE272300", "GSE218791", "GSE300381", "GSE220729"]
 
     # 1. Verify ALL Stage-A SHA-256 locks BEFORE fetching any Stage-B outcomes

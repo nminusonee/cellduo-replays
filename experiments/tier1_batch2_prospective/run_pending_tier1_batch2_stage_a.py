@@ -67,7 +67,7 @@ def git_head_commit(repo_root: Path) -> str:
         return "UNKNOWN"
 
 
-def assert_modal_profile(expected: str = "ananimm052") -> None:
+def assert_modal_profile(expected: str | None = None) -> None:
     prof = os.environ.get("MODAL_PROFILE", "").strip()
     if prof != expected:
         raise RuntimeError(f"Expected MODAL_PROFILE={expected!r}, got {prof!r}. Set $env:MODAL_PROFILE = '{expected}'.")
@@ -687,7 +687,7 @@ def _run_batch2_stage_a_body(study: str, payload: dict, tmp_dir: Path) -> dict:
 
 
 def main() -> None:
-    assert_modal_profile("ananimm052")
+    assert_modal_profile()
     payload = {
         "v1_bytes": V1_BUNDLE.read_bytes(),
         "v2_bytes": V2_BUNDLE.read_bytes(),
@@ -739,7 +739,7 @@ def main() -> None:
             "study": gse,
             "stage": "STAGE_A_FROZEN",
             "execution": "modal",
-            "modal_profile": "ananimm052",
+            "modal_profile": os.environ.get("MODAL_PROFILE", ""),
             "timestamp_utc": utc_now,
             "git_commit": git_commit,
             "code_sha256": code_sha,

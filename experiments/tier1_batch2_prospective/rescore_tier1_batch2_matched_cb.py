@@ -413,7 +413,7 @@ def make_cb_only_op(op: PairwiseCytoSigOperator) -> PairwiseCytoSigOperator:
 
 
 def main() -> None:
-    assert_modal_profile("ananimm052")
+    assert_modal_profile()
     studies = ["GSE270399", "GSE272300", "GSE218791", "GSE300381", "GSE220729"]
     genes_by_study: dict[str, list[str]] = {}
     for gse in studies:

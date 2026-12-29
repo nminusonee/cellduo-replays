@@ -2,10 +2,10 @@
 
 > **Date:** 2026-12-29  
 > **Repo:** `CellduoReplay` (`v1.0.1` / `cellduoreplay_v2_human.npz` vs `v1_baseline`)  
-> **Modal Workspace:** `ananimm052` (5 parallel containers)  
+> **Compute:** Modal (5 parallel containers)  
 > **Provenance & Deep-Check Downgrade (`FAIL -> DEV_RESCORED`):**
 > Stage-A manifests were committed at `ca5ab47` before Stage-B ran, **but** a 3-lens deep-check audit caught 4 `BLOCKER` defects in the original Stage-A/B harness: (1) `y_cb` used `adj_0` (`L_base=0`) instead of matched-`basal_attenuation` `cb_only`, contaminating `spearman_nz`, `full_mae_ratio`, and non-cognate `P@20`; (2) `GSE218791` Q3b `spearman_nz` was algebraically inflated by shared `-c * (x_0(CAR) - x_0(Empty))` baseline noise; (3) `make_tumor_probe`'s uniform `0.1 * rms_ref` floor broke `sender_perm` (`MHC-I / rms ≈ 0.94 >> 0.25`) and put active markers at `~18.9×` RMS; (4) `simulator/pairwise_cytosig.py` had uncommitted local edits (opt-in `cellgemma_weight=0.0`, default OFF) when uploaded to Modal and manifests recorded pre-commit `HEAD` (`2216510`).
-> Accordingly, all 5 studies are classified as **dev-rescored diagnostics** (permanently burned in `CellduoReplay/AGENTS.md`) and re-scored below using exact **matched `cb_only`** ([rescore_tier1_batch2_matched_cb.py](./rescore_tier1_batch2_matched_cb.py), [tier1_batch2_matched_cb_report.json](./tier1_batch2_matched_cb_report.json)).
+> Accordingly, all 5 studies are classified as **dev-rescored diagnostics** (permanently burned in [`BURN_TABLE.md`](../../BURN_TABLE.md)) and re-scored below using exact **matched `cb_only`** ([rescore_tier1_batch2_matched_cb.py](./rescore_tier1_batch2_matched_cb.py), [tier1_batch2_matched_cb_report.json](./tier1_batch2_matched_cb_report.json)).
 
 ---
 

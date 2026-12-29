@@ -1,0 +1,101 @@
+{
+  "study": "GSE345409",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "v1_bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "v2_bundle_sha256": "bfcbbb8ecd4ce560fbe0b84f08803b0fabace8432bf479d9accb9259000bea23",
+  "preds_npz_sha256": "32b7d0f86d62646d28f43c73734084f2832787798a976afc1ae175ac9ed663b4",
+  "n_genes": 26489,
+  "qc": {
+    "CD39_neg": {
+      "n_genes": 26489,
+      "n_nans": 0,
+      "min_expected_count": 0.0,
+      "max_expected_count": 669076.58,
+      "lib_expected_count": 4293764.99,
+      "markers": {
+        "CD3D": 0.552,
+        "CD3E": 1.114,
+        "CD8A": 6.981,
+        "CD8B": 0.0,
+        "CD4": 0.0,
+        "CD14": 0.0,
+        "MS4A1": 0.0,
+        "CD19": 0.0,
+        "ENTPD1": 1.924,
+        "PDCD1": 0.0,
+        "HAVCR2": 0.0,
+        "LAG3": 0.0,
+        "IFNG": 0.0,
+        "GZMB": 0.0,
+        "PRF1": 5.634
+      },
+      "gate_tc_from_probe": 0.0,
+      "gate_probe_from_tc": 0.0,
+      "stability_72h": {
+        "contractive": true,
+        "max_rho_off": 0.13933741170939978
+      }
+    },
+    "CD39_med": {
+      "n_genes": 26489,
+      "n_nans": 0,
+      "min_expected_count": 0.0,
+      "max_expected_count": 867325.9,
+      "lib_expected_count": 4682968.999999999,
+      "markers": {
+        "CD3D": 0.0,
+        "CD3E": 0.0,
+        "CD8A": 0.0,
+        "CD8B": 0.0,
+        "CD4": 0.0,
+        "CD14": 0.0,
+        "MS4A1": 0.0,
+        "CD19": 0.0,
+        "ENTPD1": 0.0,
+        "PDCD1": 0.0,
+        "HAVCR2": 0.0,
+        "LAG3": 0.0,
+        "IFNG": 0.0,
+        "GZMB": 0.0,
+        "PRF1": 0.0
+      },
+      "gate_tc_from_probe": 0.0,
+      "gate_probe_from_tc": 0.0,
+      "stability_72h": {
+        "contractive": true,
+        "max_rho_off": 0.0
+      }
+    },
+    "CD39_high": {
+      "n_genes": 26489,
+      "n_nans": 0,
+      "min_expected_count": 0.0,
+      "max_expected_count": 229141.0,
+      "lib_expected_count": 1233973.0,
+      "markers": {
+        "CD3D": 0.0,
+        "CD3E": 0.0,
+        "CD8A": 6.192,
+        "CD8B": 0.0,
+        "CD4": 0.0,
+        "CD14": 0.0,
+        "MS4A1": 2.551,
+        "CD19": 3.528,
+        "ENTPD1": 10.492,
+        "PDCD1": 0.0,
+        "HAVCR2": 0.0,
+        "LAG3": 3.31,
+        "IFNG": 0.0,
+        "GZMB": 0.0,
+        "PRF1": 6.255
+      },
+      "gate_tc_from_probe": 0.0,
+      "gate_probe_from_tc": 0.0,
+      "stability_72h": {
+        "contractive": true,
+        "max_rho_off": 0.00027219892388008265
+      }
+    }
+  }
+}

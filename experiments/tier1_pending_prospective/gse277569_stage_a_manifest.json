@@ -1,0 +1,87 @@
+{
+  "study": "GSE277569",
+  "stage": "STAGE_A_FROZEN",
+  "execution": "modal",
+  "v1_bundle_sha256": "d95b9ace45dcd83448b2caa136f269e96dce596923db4dc1016259935cf74b2d",
+  "v2_bundle_sha256": "bfcbbb8ecd4ce560fbe0b84f08803b0fabace8432bf479d9accb9259000bea23",
+  "preds_npz_sha256": "00dabacb68b279472f9e3566590013b6cc457043b19bb519fb812e33eba4c513",
+  "n_genes": 20062,
+  "qc": {
+    "pdots_0h_h5": {
+      "n_features_total": 20091,
+      "n_gex_features": 20091,
+      "n_cells_raw": 13083,
+      "feature_types": [
+        "Gene Expression"
+      ],
+      "n_nans": 0,
+      "min_val": 1.0,
+      "max_val": 2509.0,
+      "is_integer_umi": true
+    },
+    "cart_0h_h5": {
+      "n_features_total": 20091,
+      "n_gex_features": 20091,
+      "n_cells_raw": 9592,
+      "feature_types": [
+        "Gene Expression"
+      ],
+      "n_nans": 0,
+      "min_val": 1.0,
+      "max_val": 2038.0,
+      "is_integer_umi": true
+    },
+    "n_mel_0h": 5188,
+    "n_endog_cd3_in_pdots_0h": 2203,
+    "n_endog_cd45_in_pdots_0h": 2276,
+    "endog_cd3_frac_in_pdots_0h": 0.1684,
+    "n_cart_cd8_0h": 7280,
+    "n_cart_cd4_0h": 406,
+    "n_cart_all_cd3_0h": 9421,
+    "lib_mel_0h": 52997538.0,
+    "lib_cart_cd8_0h": 56870989.0,
+    "mel_0h_markers": {
+      "MLANA": 9.749,
+      "PMEL": 10.906,
+      "MITF": 8.681,
+      "CD276": 5.184,
+      "CD274": 2.238,
+      "PDCD1LG2": 1.191,
+      "TGFB1": 3.846,
+      "B2M": 10.088,
+      "HLA-A": 10.376,
+      "CD3D": 0.0,
+      "CD8A": 0.272,
+      "PTPRC": 0.0
+    },
+    "cart_cd8_0h_markers": {
+      "CD3D": 9.808,
+      "CD3E": 9.756,
+      "CD8A": 8.168,
+      "CD8B": 7.781,
+      "CD4": 0.0,
+      "PDCD1": 0.56,
+      "IFNG": 3.505,
+      "GZMB": 7.256,
+      "PRF1": 6.669,
+      "NKG7": 10.366,
+      "MLANA": 0.0,
+      "PMEL": 0.0
+    },
+    "gate_tc_from_mel": 1.0595402735761963,
+    "gate_mel_from_tc": 0.0,
+    "mel_non_tcell_leak": 0.0,
+    "stability": {
+      "v1_baseline": {
+        "contractive": true,
+        "max_rho_off": 0.0210084487699547,
+        "max_real_eig_total": 0.030075616099491047
+      },
+      "v2_full": {
+        "contractive": true,
+        "max_rho_off": 0.016828992191434296,
+        "max_real_eig_total": 0.03236763268889259
+      }
+    }
+  }
+}

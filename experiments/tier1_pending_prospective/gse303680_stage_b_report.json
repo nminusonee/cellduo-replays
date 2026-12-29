@@ -1,0 +1,476 @@
+{
+  "study": "GSE303680",
+  "stage": "STAGE_B_REVEALED",
+  "preds_npz_sha256": "c5bbd42b30f24876aa0f14d4737134bfc3a5f99fbee76c99a175036f6f64c454",
+  "stage_a_qc": {
+    "BS788": {
+      "h5": {
+        "n_features_total": 36604,
+        "n_gex_features": 36601,
+        "n_cells_raw": 2809,
+        "feature_types": [
+          "Gene Expression",
+          "Multiplexing Capture"
+        ],
+        "n_nans": 0,
+        "min_val": 1.0,
+        "max_val": 3013.0,
+        "is_integer_umi": true
+      },
+      "n_cd8_pure": 418,
+      "n_cd3_total": 2472,
+      "lib_cd8": 2439659.0,
+      "markers": {
+        "CD3D": 9.675,
+        "CD3E": 9.033,
+        "CD8A": 8.761,
+        "CD8B": 8.852,
+        "CD4": 0.0,
+        "CD14": 0.0,
+        "MS4A1": 0.0,
+        "EPCAM": 0.0,
+        "PDCD1": 3.593,
+        "ENTPD1": 2.918,
+        "IFNG": 3.136,
+        "GZMB": 7.541,
+        "PRF1": 7.509
+      },
+      "gate_tc_from_probe": 1.0817578006876638,
+      "gate_probe_from_tc": 0.7129763208257203,
+      "stability_48h": {
+        "contractive": true,
+        "max_rho_off": 0.05887280675438002
+      }
+    },
+    "BS786": {
+      "h5": {
+        "n_features_total": 36604,
+        "n_gex_features": 36601,
+        "n_cells_raw": 3183,
+        "feature_types": [
+          "Gene Expression",
+          "Multiplexing Capture"
+        ],
+        "n_nans": 0,
+        "min_val": 1.0,
+        "max_val": 15205.0,
+        "is_integer_umi": true
+      },
+      "n_cd8_pure": 1091,
+      "n_cd3_total": 2956,
+      "lib_cd8": 5405477.0,
+      "markers": {
+        "CD3D": 10.172,
+        "CD3E": 9.074,
+        "CD8A": 9.171,
+        "CD8B": 8.72,
+        "CD4": 0.0,
+        "CD14": 0.0,
+        "MS4A1": 0.0,
+        "EPCAM": 0.0,
+        "PDCD1": 4.547,
+        "ENTPD1": 4.429,
+        "IFNG": 4.536,
+        "GZMB": 9.074,
+        "PRF1": 7.177
+      },
+      "gate_tc_from_probe": 1.083324009040719,
+      "gate_probe_from_tc": 0.6842287444535211,
+      "stability_48h": {
+        "contractive": true,
+        "max_rho_off": 0.05340518508878234
+      }
+    }
+  },
+  "outcome_cell_qc": {
+    "BS788": {
+      "n_cd8": 618,
+      "n_raw": 2703
+    },
+    "BS786": {
+      "n_cd8": 517,
+      "n_raw": 1674
+    }
+  },
+  "checkpoint_sweep": {
+    "24h": [
+      {
+        "checkpoint_scale": 0.0,
+        "mean_max_pred_delta": 0.0,
+        "mean_eff_mae": 0.4442,
+        "mean_full_ratio": 1.0,
+        "mean_p_at_20": 0.0,
+        "mean_dir_acc": 0.0,
+        "mean_spearman_nz": 0.0,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.76078,
+            "full_ratio": 1.0,
+            "p_at_20": 0.0,
+            "dir_acc": 0.0,
+            "spearman_nz": 0.0
+          },
+          "BS786": {
+            "eff_mae": 0.12762,
+            "full_ratio": 1.0,
+            "p_at_20": 0.0,
+            "dir_acc": 0.0,
+            "spearman_nz": 0.0
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.02,
+        "mean_max_pred_delta": 0.09033,
+        "mean_eff_mae": 0.44579,
+        "mean_full_ratio": 1.00024,
+        "mean_p_at_20": 0.075,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0744,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.75334,
+            "full_ratio": 1.00012,
+            "p_at_20": 0.1,
+            "dir_acc": 0.4,
+            "spearman_nz": -0.0058
+          },
+          "BS786": {
+            "eff_mae": 0.13824,
+            "full_ratio": 1.00036,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.143
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.04,
+        "mean_max_pred_delta": 0.1772,
+        "mean_eff_mae": 0.44904,
+        "mean_full_ratio": 1.0005,
+        "mean_p_at_20": 0.075,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0763,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.74617,
+            "full_ratio": 1.00025,
+            "p_at_20": 0.1,
+            "dir_acc": 0.4,
+            "spearman_nz": -0.0058
+          },
+          "BS786": {
+            "eff_mae": 0.15191,
+            "full_ratio": 1.00075,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1468
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.06,
+        "mean_max_pred_delta": 0.2608,
+        "mean_eff_mae": 0.45217,
+        "mean_full_ratio": 1.00076,
+        "mean_p_at_20": 0.075,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0764,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.73927,
+            "full_ratio": 1.00038,
+            "p_at_20": 0.1,
+            "dir_acc": 0.4,
+            "spearman_nz": -0.0059
+          },
+          "BS786": {
+            "eff_mae": 0.16507,
+            "full_ratio": 1.00113,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1469
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.1,
+        "mean_max_pred_delta": 0.41892,
+        "mean_eff_mae": 0.46394,
+        "mean_full_ratio": 1.00129,
+        "mean_p_at_20": 0.075,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.077,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.73221,
+            "full_ratio": 1.00068,
+            "p_at_20": 0.1,
+            "dir_acc": 0.4,
+            "spearman_nz": -0.006
+          },
+          "BS786": {
+            "eff_mae": 0.19566,
+            "full_ratio": 1.00191,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.148
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.2,
+        "mean_max_pred_delta": 0.76825,
+        "mean_eff_mae": 0.51237,
+        "mean_full_ratio": 1.0028,
+        "mean_p_at_20": 0.075,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0775,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.75012,
+            "full_ratio": 1.00161,
+            "p_at_20": 0.1,
+            "dir_acc": 0.4,
+            "spearman_nz": -0.0063
+          },
+          "BS786": {
+            "eff_mae": 0.27462,
+            "full_ratio": 1.00398,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1486
+          }
+        }
+      }
+    ],
+    "48h": [
+      {
+        "checkpoint_scale": 0.0,
+        "mean_max_pred_delta": 0.0,
+        "mean_eff_mae": 0.4442,
+        "mean_full_ratio": 1.0,
+        "mean_p_at_20": 0.0,
+        "mean_dir_acc": 0.0,
+        "mean_spearman_nz": 0.0,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.76078,
+            "full_ratio": 1.0,
+            "p_at_20": 0.0,
+            "dir_acc": 0.0,
+            "spearman_nz": 0.0
+          },
+          "BS786": {
+            "eff_mae": 0.12762,
+            "full_ratio": 1.0,
+            "p_at_20": 0.0,
+            "dir_acc": 0.0,
+            "spearman_nz": 0.0
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.02,
+        "mean_max_pred_delta": 0.08746,
+        "mean_eff_mae": 0.44568,
+        "mean_full_ratio": 1.00031,
+        "mean_p_at_20": 0.05,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0682,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.7536,
+            "full_ratio": 1.00016,
+            "p_at_20": 0.05,
+            "dir_acc": 0.4,
+            "spearman_nz": 0.0012
+          },
+          "BS786": {
+            "eff_mae": 0.13777,
+            "full_ratio": 1.00046,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1375
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.04,
+        "mean_max_pred_delta": 0.17158,
+        "mean_eff_mae": 0.44883,
+        "mean_full_ratio": 1.00063,
+        "mean_p_at_20": 0.05,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0688,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.74669,
+            "full_ratio": 1.00033,
+            "p_at_20": 0.05,
+            "dir_acc": 0.4,
+            "spearman_nz": 0.0012
+          },
+          "BS786": {
+            "eff_mae": 0.15097,
+            "full_ratio": 1.00094,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1389
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.06,
+        "mean_max_pred_delta": 0.25253,
+        "mean_eff_mae": 0.4523,
+        "mean_full_ratio": 1.00097,
+        "mean_p_at_20": 0.05,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0691,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.74004,
+            "full_ratio": 1.00051,
+            "p_at_20": 0.05,
+            "dir_acc": 0.4,
+            "spearman_nz": 0.0012
+          },
+          "BS786": {
+            "eff_mae": 0.16456,
+            "full_ratio": 1.00142,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1394
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.1,
+        "mean_max_pred_delta": 0.40562,
+        "mean_eff_mae": 0.46739,
+        "mean_full_ratio": 1.00172,
+        "mean_p_at_20": 0.05,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0692,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.73166,
+            "full_ratio": 1.00094,
+            "p_at_20": 0.05,
+            "dir_acc": 0.4,
+            "spearman_nz": 0.0012
+          },
+          "BS786": {
+            "eff_mae": 0.20311,
+            "full_ratio": 1.0025,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1395
+          }
+        }
+      },
+      {
+        "checkpoint_scale": 0.2,
+        "mean_max_pred_delta": 0.74384,
+        "mean_eff_mae": 0.52083,
+        "mean_full_ratio": 1.00384,
+        "mean_p_at_20": 0.05,
+        "mean_dir_acc": 0.375,
+        "mean_spearman_nz": -0.0713,
+        "by_patient": {
+          "BS788": {
+            "eff_mae": 0.74911,
+            "full_ratio": 1.00236,
+            "p_at_20": 0.05,
+            "dir_acc": 0.4,
+            "spearman_nz": -0.0027
+          },
+          "BS786": {
+            "eff_mae": 0.29254,
+            "full_ratio": 1.00531,
+            "p_at_20": 0.05,
+            "dir_acc": 0.35,
+            "spearman_nz": -0.1399
+          }
+        }
+      }
+    ]
+  },
+  "cellgemma": {
+    "lfc_stats": {
+      "n_values": 3732282.0,
+      "rms": 0.022787229510061915,
+      "p50": 0.0,
+      "p90": 0.02451002597808838,
+      "p95": 0.04187154769897461,
+      "p99": 0.08402252197265625,
+      "max_abs": 1.8632713556289673,
+      "frac_gt_005": 0.03495823734648132,
+      "frac_gt_threshold": 0.0006191922260965275
+    },
+    "modes": {
+      "cytosig_only": {
+        "act_p20": 0.05,
+        "act_dir": 0.35,
+        "act_sp": -0.1147,
+        "rescue_p20": 0.05,
+        "rescue_dir": 0.375,
+        "rescue_sp": -0.0691,
+        "rescue_eff_mae": 0.4523,
+        "L_fb": 110.208
+      },
+      "tcell_only_half": {
+        "act_p20": 0.05,
+        "act_dir": 0.35,
+        "act_sp": -0.1127,
+        "rescue_p20": 0.05,
+        "rescue_dir": 0.375,
+        "rescue_sp": -0.0363,
+        "rescue_eff_mae": 0.4523,
+        "L_fb": 109.136
+      },
+      "tcell_only_full": {
+        "act_p20": 0.05,
+        "act_dir": 0.35,
+        "act_sp": -0.1076,
+        "rescue_p20": 0.05,
+        "rescue_dir": 0.375,
+        "rescue_sp": -0.0144,
+        "rescue_eff_mae": 0.4523,
+        "L_fb": 181.601
+      },
+      "tumor_only_full": {
+        "act_p20": 0.05,
+        "act_dir": 0.35,
+        "act_sp": -0.1147,
+        "rescue_p20": 0.05,
+        "rescue_dir": 0.375,
+        "rescue_sp": -0.0691,
+        "rescue_eff_mae": 0.4523,
+        "L_fb": 110.209
+      },
+      "both_half": {
+        "act_p20": 0.05,
+        "act_dir": 0.35,
+        "act_sp": -0.1127,
+        "rescue_p20": 0.05,
+        "rescue_dir": 0.375,
+        "rescue_sp": -0.0363,
+        "rescue_eff_mae": 0.4523,
+        "L_fb": 109.136
+      },
+      "both_full": {
+        "act_p20": 0.05,
+        "act_dir": 0.35,
+        "act_sp": -0.1076,
+        "rescue_p20": 0.05,
+        "rescue_dir": 0.375,
+        "rescue_sp": -0.0144,
+        "rescue_eff_mae": 0.4523,
+        "L_fb": 181.601
+      }
+    }
+  }
+}
